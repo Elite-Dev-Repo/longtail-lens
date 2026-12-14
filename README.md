@@ -10,8 +10,7 @@ triggered it. Built for the **Long Tail: CoinGecko API Hackathon on Solana**
 (Superteam Earn), **Analytics** track: users read the report; a grounded data
 pipeline underneath does the fetching, checking, and citing.
 
-- **Live demo:** TODO — add deployed URL here before submitting
-  (e.g. `https://longtail-lens.vercel.app`)
+- **Live demo:** https://longtail-lens.vercel.app
 - **Hackathon:** Long Tail: CoinGecko API Hackathon on Solana (Superteam Earn)
 - **Track:** Analytics
 - **Deadline:** 15 December 2026, 23:59 UTC
@@ -46,21 +45,11 @@ The browser talks directly to public APIs.
 
 ## Screenshots
 
-> TODO: capture these before submitting — see
-> [`docs/screenshots/README.md`](docs/screenshots/README.md) for exactly what
-> to shoot and how.
-
-| Screenshot | What it shows |
-| --- | --- |
-| `docs/screenshots/1-report.png` | TODO — full report for a well-known token (BONK): headline stats, 7-day chart, risk score |
-| `docs/screenshots/2-flags.png` | TODO — risk checks section with evidence figures next to each flag |
-| `docs/screenshots/3-pools-warnings.png` | TODO — deepest pools table plus data-gap warnings on a thin/obscure token |
-
-<!-- TODO: uncomment once captured
 ![LongTail Lens report](docs/screenshots/1-report.png)
+
 ![Risk flags with evidence](docs/screenshots/2-flags.png)
+
 ![Pools and data-gap warnings](docs/screenshots/3-pools-warnings.png)
--->
 
 ## Setup
 
